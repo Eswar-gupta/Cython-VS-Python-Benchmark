@@ -21,8 +21,8 @@ from Cython.Build import cythonize
 
 extensions = [
     Extension(
-        name="mc_cython",
-        sources=["mc_cython.pyx"],
+        name="cython_algos",
+        sources=["cython_algos.pyx"],
         include_dirs=[np.get_include()],
         # Silence the deprecated-NumPy-API warning from `cimport numpy`.
         define_macros=[("NPY_NO_DEPRECATED_API", "NPY_1_7_API_VERSION")],
@@ -30,7 +30,7 @@ extensions = [
 ]
 
 setup(
-    name="mc_cython",
+    name="cython_algos",
     ext_modules=cythonize(
         extensions,
         compiler_directives={
