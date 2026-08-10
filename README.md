@@ -58,19 +58,3 @@ chmod +x run.sh
 ```
 
 Once finished, the script will output `Algorithium_wise_latesy_graphs.png` and `final_benchmark.png` directly to your directory.
-
----
-
-## 💼 Resume Bullet Points
-
-*If you are using this project for your resume, here are a few ways you can highlight your work depending on the role you are applying for:*
-
-### For Software Development Engineering (SDE) Roles:
-* Designed a performance analysis suite comparing pure Python and Cython across diverse computational paradigms (math, memory arrays, and string manipulation).
-* Optimized character-level string manipulation bottlenecks by **64x** and raw mathematical loops by **47x** using Ahead-Of-Time (AOT) compiled Cython extensions.
-* Automated the full build, test, and visualization pipeline using bash scripting and Matplotlib, ensuring reproducible benchmarking across environments.
-
-### For Quantitative / Low-Latency Systems Roles:
-* Developed a low-latency benchmarking framework evaluating the interpreter overhead of Python for tight algorithmic loops.
-* Implemented European option pricing natively in Cython, bypassing dynamic memory allocation and JIT compilation to achieve deterministic execution and a **47x** latency reduction.
-* Profiled algorithm complexity at scaling sizes ($N=10^5$), proving the necessity of static typing and C-level memory access for tick-by-tick computational models.
